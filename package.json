@@ -21,7 +21,7 @@
   "dependencies": {
     "archiver": "^5",
     "csv-parse": "^5",
-    "koru": "github:jacott/koru#9a5a7e832e7d718786a6e4cc4546c293ebe9cb27"
+    "koru": "github:jacott/koru#33bb2e75217a5ab8572efb96a5dbea2862ab98e4"
   },
   "devDependencies": {
     "esbuild": "^0.25",
