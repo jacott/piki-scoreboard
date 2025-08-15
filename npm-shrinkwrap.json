@@ -11,7 +11,7 @@
       "dependencies": {
         "archiver": "^5",
         "csv-parse": "^5",
-        "koru": "github:jacott/koru#33bb2e75217a5ab8572efb96a5dbea2862ab98e4"
+        "koru": "github:jacott/koru#9a3de2afa91b8f70ecc9085a222a2a868a2f553e"
       },
       "devDependencies": {
         "esbuild": "^0.25",
@@ -1338,8 +1338,8 @@
     },
     "node_modules/koru": {
       "version": "0.42.0",
-      "resolved": "git+ssh://git@github.com/jacott/koru.git#33bb2e75217a5ab8572efb96a5dbea2862ab98e4",
-      "integrity": "sha512-MirK7MgU4PYojeaA53odHWvyvqemUDJtgrhuigBnFtcghQwWNjHP1IafFe5no7xXlKEwsIhenTBI1LPsWQTN/Q==",
+      "resolved": "git+ssh://git@github.com/jacott/koru.git#9a3de2afa91b8f70ecc9085a222a2a868a2f553e",
+      "integrity": "sha512-veV2nkwcpmbWXQeg6neoWbkUjeBHk3qlM9Vx0B0jsRa77UrTrQAVVfIVNZim/Y4diriN4kzw6vVl33m7umrfxQ==",
       "hasInstallScript": true,
       "license": "MIT",
       "dependencies": {
