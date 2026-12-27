@@ -1,16 +1,10 @@
 # piki-scoreboard
 
-Piki is a results-management system for IFSC-format climbing competitions. Piki allows some
-customization for organizations who wish to modify the competition format: administrators can
-designate the number of rounds in the competition, the quota of competitors for each round, and the
-number of boulders for each round in a Boulder competition. Piki's scoring system follows the IFSC
-rules and is not customizable.
+Piki is a web application for managing climbing competition results following the [World
+Climbing](https://www.worldclimbing.com/) format. The logic deciding rankings may be out of date
+from the latest World Climbing rules; the ranking logic was last updated December 2022.
 
-## Online service
-
-A Piki system is currently hosted by [Vimaly](http://vimaly.com) as
-[piki.vimaly.com](https://piki.vimaly.com/). Organizations wanting to use the service please read
-the help page within the system.
+For more information, see [`app/ui/help.html`](app/ui/help.html).
 
 ## Installing and Testing
 

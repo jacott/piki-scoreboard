@@ -158,31 +158,34 @@
     <section name="general-info">
       <h1>General information</h1>
       <ul>
-        <li>Piki is a web application for managing the results
-        of <a href="https://www.ifsc-climbing.org">IFSC</a>-format climbing competitions. Piki
-        allows some customization of the <i>competition format</i>: for Lead and Boulder
-        competitions, Admins can designate the number of rounds in the competition, the quota of
-        competitors for each round, and for boulder competitions the number of boulders for each
-        round. Piki's <i>scoring system</i> follows the IFSC rules and is not customizable.</li>
-        <li>Piki is in beta:
-          <ul>
-            <li>New features are being added which may change the way Piki works.</li>
-            <li>Please expect defects and issues to arise as you use the system.</li>
-          </ul>
+        <li>
+          Piki is a web application for managing climbing competition results following
+          the <a href="https://www.worldclimbing.com/">World Climbing</a> format. The logic deciding
+          rankings may be out of date from the latest World Climbing rules; the ranking logic was
+          last updated December 2022. Piki allows some customization of the <i>competition
+          format</i>: for Lead and Boulder competitions, Admins can designate the number of rounds
+          in the competition, the quota of competitors for each round, and for boulder competitions
+          the number of boulders for each round. Piki's <i>scoring system</i> follows the World
+          Climbing rules and is not customizable.
         </li>
-        <li>Piki is developed and tested only for use with
-        the <a href="https://www.google.com/intl/en/chrome/browser/">Google Chrome</a> web
-        browser. Piki may or may not work with other web browsers.</li>
-        <li>The <a href="https://github.com/jacott/piki-scoreboard">Piki code</a> is published under
-        the <a href="http://www.gnu.org/licenses/agpl-3.0.html">GNU Affero General Public
-        Licence</a>.</li>
+        <li>
+          Piki is in beta: New features are being added which may change the way Piki works. Defects
+          and issues may arise as you use the system.
+        </li>
+        <li>
+          Piki is developed and tested only for use with
+          the <a href="https://www.google.com/intl/en/chrome/browser/">Google Chrome</a> web
+          browser. Piki may or may not work with other web browsers.</li>
+        <li>
+          <a href="https://github.com/jacott/piki-scoreboard">Piki</a> is free software available on
+          GitHub. Anyone may self-host their own instance of the app.
+        </li>
+        <li>
+          ThePiki code is published under
+          the <a href="http://www.gnu.org/licenses/agpl-3.0.html">GNU Affero General Public
+          Licence</a>.
+        </li>
       </ul>
-    </section>
-
-    <section name="org-reg">
-      <h1>Apply to use Piki for your organization's climbing competitions</h1>
-      <p>Please read the <a href="#disclaimer">Disclaimer</a> and <a href="#general-info">General information</a>, and then <a href="mailto:piki@vimaly.com?subject=Application%20to%20register%20as%20an%20organization%20on%20Piki&body=Organization%20name:%20%0a%0aOrganization%20website:%20%0a%0aOrganization%20email%20address:%20%0a%0aName%20of%20person%20to%20be%20my%20organization's%20Piki%20Admin:%20%0a%0aThe%20email%20address%20that%20person%20wishes%20to%20use%20to%20sign%20in:%20%0a%0aName%20and%20date%20of%20the%20first%20event%20where%20we%20would%20like%20to%20test%20Piki:%20%0a%0aMy%20organization%20_____________________________%20(insert%20organization%20name)%20understands%20and%20accepts%20the%20Disclaimer%20and%20General%20Information%20in%20the%20Help%20on%20the%20Piki%20website.%0a%0aHow%20we%20heard%20about%20Piki:%20%0a%0aAny%20further%20information:%20">apply to register as an organization</a>.
-      </p>
     </section>
 
     <section name="user-reg">
@@ -546,27 +549,14 @@
         Piki is developed by volunteers on an as-we-can basis. Piki and its developers make no
         undertakings. Specifically, but not exclusively, we do not undertake:
         <ul>
-          <li>That Piki will be available at a specific time or that it will continue to be available.</li>
+          <li>That the Piki code will be available at a specific time or that it will continue to be available.</li>
           <li>That Piki will include a desired feature, even a feature considered essential to the
           running of a competition, or will continue to include existing features.</li>
           <li>That Piki will be free of significant defects at any time.</li>
           <li>To fix known defects.</li>
           <li>That Piki will function as described in this <i>Help</i> document or in other communications.</li>
-          <li>That Piki organizations and users will continue to have access to their Piki accounts.</li>
-          <li>That data entered into the Piki system will be kept private. We will endeavour to
-          ensure, but do not undertake, that only Piki's developers and an organization's users with
-          admin status can access that organization's user email addresses.</li>
-          <li>That data entered into Piki will be saved and will continue to be available to the
-          organization. We will endeavour to ensure, but do not undertake, that data stored in Piki
-          is backed up, and made available to user organizations on request.</li>
-          <li>To accept applications to register as an organization.</li>
           <li>To provide training, help or support.</li>
         </ul>
-      </p>
-      <p>
-        Piki's developers take no responsibility for Piki's content. In particular, Piki takes no
-        responsibility for the accuracy or offensiveness of any content. At the developers'
-        discretion, offensive content may be removed without warning.
       </p>
     </section>
 
@@ -617,28 +607,12 @@
 
         <h1>How are the rankings, series results or team results calculated?</h1>
         <p>Piki calculates rankings, series results and team results as set out in
-        the <a href="https://www.ifsc-climbing.org">IFSC</a> rules.
+        the <a href="https://www.worldclimbing.com/">World Climbing</a> rules.
         </p>
 
         <h1>I can't select all of the categories I want to print</h1>
         {{> SelectCategoriesToPrint}}
       </section>
     </section>
-
-    <section name="contact-us">
-      <h1>Contact us</h1>
-      <p>
-        <a href="#org-reg">Apply to use Piki for your organization's climbing competitions.</a>
-      </p>
-      <p>
-        To sign up to manage your organization's Piki events, please contact a <i>Piki Org Admin</i>
-        from your organization to arrange to be added as a Piki user.
-      </p>
-      <p>If you have feedback, suggestions, or questions not answered in the Help,
-      please <a href="mailto:piki@vimaly.com?subject=enquiry%20from%20Piki%20website">email
-      Piki</a>.
-      </p>
-    </section>
-
   </div>
 </template>
