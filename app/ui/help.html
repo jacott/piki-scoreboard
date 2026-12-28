@@ -150,42 +150,40 @@
       </p>
     </abstract>
 
-    <nav>
-      <h1>Topics</h1>
+    <nav style="margin-bottom: 1em;">
+      <h1 style="margin-bottom: 0.8em;">Topics</h1>
       {{contents}}
     </nav>
 
     <section name="general-info">
       <h1>General information</h1>
-      <ul>
-        <li>
-          Piki is a web application for managing climbing competition results following
-          the <a href="https://www.worldclimbing.com/">World Climbing</a> format. The logic deciding
-          rankings may be out of date from the latest World Climbing rules; the ranking logic was
-          last updated December 2022. Piki allows some customization of the <i>competition
-          format</i>: for Lead and Boulder competitions, Admins can designate the number of rounds
-          in the competition, the quota of competitors for each round, and for boulder competitions
-          the number of boulders for each round. Piki's <i>scoring system</i> follows the World
-          Climbing rules and is not customizable.
-        </li>
-        <li>
-          Piki is in beta: New features are being added which may change the way Piki works. Defects
-          and issues may arise as you use the system.
-        </li>
-        <li>
-          Piki is developed and tested only for use with
-          the <a href="https://www.google.com/intl/en/chrome/browser/">Google Chrome</a> web
-          browser. Piki may or may not work with other web browsers.</li>
-        <li>
-          <a href="https://github.com/jacott/piki-scoreboard">Piki</a> is free software available on
-          GitHub. Anyone may self-host their own instance of the app.
-        </li>
-        <li>
-          ThePiki code is published under
-          the <a href="http://www.gnu.org/licenses/agpl-3.0.html">GNU Affero General Public
-          Licence</a>.
-        </li>
-      </ul>
+      <p>
+        <ul>
+          <li>
+            Piki is a web application for managing the results of competitions following
+            the <a href="https://www.worldclimbing.com/">World Climbing</a> competition format. The logic
+            deciding rankings may be out of date from the latest World Climbing rules; the ranking logic was
+            last updated December 2022. Piki allows some customization of the <i>competition format</i>: for
+            Lead and Boulder competitions, Admins can designate the number of rounds in the competition, the
+            quota of competitors for each round, and for boulder competitions the number of boulders for each
+            round. Piki's <i>scoring system</i> follows the World Climbing rules and is not customizable.
+          </li>
+          <li>
+            Piki is in beta: New features are being added which may change the way Piki works. Defects
+            and issues may arise as you use the system.
+          </li>
+          <li>
+            Piki is developed and tested only for use with
+            the <a href="https://www.google.com/intl/en/chrome/browser/">Google Chrome</a> web
+            browser. Piki may or may not work with other web browsers.</li>
+          <li>
+            The <a href="https://github.com/jacott/piki-scoreboard">Piki code</a> is free software
+            available on GitHub, published under
+            the <a href="http://www.gnu.org/licenses/agpl-3.0.html">GNU Affero General Public
+            Licence</a>. Anyone may self-host their own instance of the app.
+          </li>
+        </ul>
+      </p>
     </section>
 
     <section name="user-reg">
@@ -554,6 +552,8 @@
           running of a competition, or will continue to include existing features.</li>
           <li>That Piki will be free of significant defects at any time.</li>
           <li>To fix known defects.</li>
+          <li>That the way Piki decides rankings is up-to-date with the
+          latest <a href="https://www.worldclimbing.com/">World Climbing</a> rules.</li>
           <li>That Piki will function as described in this <i>Help</i> document or in other communications.</li>
           <li>To provide training, help or support.</li>
         </ul>
@@ -613,6 +613,11 @@
         <h1>I can't select all of the categories I want to print</h1>
         {{> SelectCategoriesToPrint}}
       </section>
+    </section>
+
+    <section name="contact-us">
+      <h1>Contact Piki developers</h1>
+      <p><a href="https://github.com/jacott/piki-scoreboard">Piki</a>.</p>
     </section>
   </div>
 </template>

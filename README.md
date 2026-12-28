@@ -1,8 +1,8 @@
 # piki-scoreboard
 
-Piki is a web application for managing climbing competition results following the [World
-Climbing](https://www.worldclimbing.com/) format. The logic deciding rankings may be out of date
-from the latest World Climbing rules; the ranking logic was last updated December 2022.
+Piki is a web application for managing the results of competitions following the [World
+Climbing](https://www.worldclimbing.com/) competition format. The logic deciding rankings may be out
+of date from the latest World Climbing rules; the ranking logic was last updated December 2022.
 
 For more information, see [`app/ui/help.html`](app/ui/help.html).
 
