@@ -39,6 +39,14 @@ define((require, exports, module) => {
       User.onChange(async (dc) => {
         if (dc.isAdd) {
           await createLogin(dc.doc);
+        } else if (dc.isDelete) {
+          // Deleting a user must not leave a stale login (keyed by email at
+          // sign-in) or orphaned roles behind: a later user reusing the
+          // email would collide with the old login. See issue #12.
+          if (dc._id !== 'guest') {
+            await UserAccount.model.where({userId: dc._id}).remove();
+            await Role.where({user_id: dc._id}).remove();
+          }
         } else {
           if (dc.hasField('email')) {
             await UserAccount.updateOrCreateUserLogin({userId: dc._id, email: dc.doc.email});

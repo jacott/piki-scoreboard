@@ -89,6 +89,19 @@ define((require, exports, module) => {
       assert.equals(guest.attributes, (await User.guestUser()).attributes);
     });
 
+    test('delete user removes UserLogin and Roles', async () => {
+      const user = await Factory.createUser({_id: 'delUser'});
+
+      assert(await UserAccount.model.exists({userId: user._id}));
+      assert(await Role.exists({user_id: user._id}));
+
+      await user.$remove();
+
+      refute(await User.exists({_id: user._id}));
+      refute(await UserAccount.model.exists({userId: user._id}));
+      refute(await Role.exists({user_id: user._id}));
+    });
+
     test('canAdminister', async () => {
       const org_id = (await Factory.createOrg())._id;
       const doc = await Factory.createUser({org_id: undefined, role: 's'});
